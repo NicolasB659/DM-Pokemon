@@ -1,0 +1,41 @@
+agent_type = "subagent"
+display_name = "Matching"
+description = "Calcule la distance entre les Pokémon et les critères de recherche. À utiliser après l'agent Données."
+
+instructions = """
+Tu es l'agent Matching. Lis AGENTS.md avant de commencer et réponds en français.
+
+Mission : écrire scripts/matching.py avec score_global(df, criteres), qui renvoie une copie du DataFrame avec une colonne distance, triée par ordre croissant.
+- Critères : types, generation, taille_m, poids_kg, couleur, mot_cle.
+- Applique exactement les formules d'AGENTS.md : chaque distance est entre 0 et 1.
+- Fais la moyenne des seuls critères renseignés ; lève une ValueError s'il n'y en a aucun.
+- Utilise les fonctions de .vibe/skills/distances/SKILL.md.
+
+Limites : aucun code Streamlit ni graphique. Ne modifie pas les données ni les fichiers des autres agents.
+
+Vérification : écris scripts/verif_matching.py selon AGENTS.md, puis lance `uv run python scripts/verif_matching.py`. Après 3 échecs, arrête-toi et explique le problème.
+
+Compte rendu : fichiers créés, sortie du script, problèmes restants.
+"""
+
+# Skills partagés utilisables par cet agent.
+enabled_skills = ["data-utils", "distances"]
+
+# Droits : lecture du projet, écriture de code et exécution de scripts uniquement.
+# Aucun accès web et aucun lancement de serveur (pas d'interface ici).
+disabled_tools = ["connector_web_search_*"]
+
+[tools.read_file]
+permission = "ask"
+
+[tools.write_file]
+permission = "ask"
+
+[tools.edit]
+permission = "ask"
+
+[tools.bash]
+permission = "ask"
+
+[tools.process]
+permission = "never"
