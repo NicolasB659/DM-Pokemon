@@ -3,6 +3,8 @@
 Pour la structure agentique j'ai décidé de mettre en place une application Streamlit qui retrouve les Pokémon les plus proches d'une recherche par caractéristiques (types, génération, taille, poids, couleur, mot-clé).
 On peut choisir n pokémons les plus proches de notre recherche puis l'application fait une visualisation sous forme d'une loi normale. Le centre est le pokémon le plus proche de notre recherche puis des plus proches ou plus éloignées quand on prend de la distance avec le centre. 
 
+On demande à l'orchestrateur d'écrire un bilan sur le fonctionnement dans le readme qui sert de base pour répondre aux demandes formulées par l'exercice. 
+
 ## Lancement
 
 Depuis la racine du projet :
@@ -135,9 +137,14 @@ configurés par `.vibe/agents/*.toml` :
 5. l'orchestrateur relance lui-même les trois vérifications avant de mettre à
    jour ce README.
 
-## Données
+## Résultats et Limites 
 
-`pokemon.csv` (lecture seule) : `numero, nom, type, generation, taille_m,
-poids_kg, image, texte, couleurs` (chaîne JSON de 1 à 3 triplets RGB).
-`images/` contient les images ; `pages/` est l'archive HTML scrapée (non
-utilisée par l'application). Le site d'origine n'est jamais recontacté.
+Les agents ont bien créé l'application streamlit qui fonctionne bien, il semble bien répondre aux demandes formulées.
+Cependant, ils ont créé plus de fichier python que ce qui était prévu notamment `orchestrateur.py`. 
+
+Il a été difficile pour moi de savoir à quel point je devais être précis pour dire ce que souhaitait dans le site. J'ai demandé à Vibe et Claude de m'aider dans cette formulation. Il me semblait effectivement y avoir un double enjeux :
+- trop peu d'information sur la structure du site risquaient de donner trop de liberté 
+- trop d'information risquaient de surcharger le contexte et donc l'efficacité de l'IA.
+
+
+
