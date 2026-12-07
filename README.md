@@ -62,7 +62,7 @@ classement des Pokémon les plus proches et un graphique en loi normale.
   divergentes et garantit la validation (JSON lu avec `json.loads`, jamais
   `eval` ; composantes RGB entières entre 0 et 255).
 - **Skill `distances`** (`scripts/distances.py`) : `distance_rgb(c1, c2)`
-  (distance euclidienne normalisée entre 0 et 1) et
+  (distance euclidienne normalisée entre 0 et 1) et 
   `positions_normales(distances)` (projection sur la courbe normale centrée
   réduite). Justification : le Matching a besoin de la distance couleur, la
   Visualisation de la projection sur la loi normale ; partager le code garantit
@@ -74,7 +74,7 @@ classement des Pokémon les plus proches et un graphique en loi normale.
   `preparer_dataset(chemin="pokemon.csv")` vérifie les colonnes du CSV et
   ajoute `liste_types`, `liste_couleurs`, `log_taille`, `log_poids`
   (`np.log10`) en conservant les colonnes d'origine. Justification : fournir un
-  tableau propre et comparable aux deux agents suivants, une seule fois.
+  tableau propre et comparable aux deux agents suivants.
 - **Agent Matching** (`scripts/matching.py`, config `.vibe/agents/matching.toml`) :
   `score_global(df, criteres)` renvoie une copie de `df` avec une colonne
   `distance`, triée par ordre croissant. Critères facultatifs : `types`,
