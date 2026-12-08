@@ -207,6 +207,8 @@ Le projet a été construit par un orchestrateur qui délègue à trois sous-age
 Les agents ont bien créé l'application streamlit et elle fonctionne bien. Il semble bien répondre aux demandes formulées.
 Cependant, ils ont créé plus de fichier python que ce qui était prévu notamment `orchestrateur.py` qui est appelé en lançant `comparateur.py`. 
 
+Les noms se superposent sur le graphique ce qui rend difficile sa lecture. Il faudrait améliorer l'agent de visualisation.
+
 Il a été difficile pour moi de savoir à quel point je devais être précis pour dire ce que souhaitait dans le site. J'ai demandé à Vibe et Claude de m'aider dans cette formulation. Il me semblait effectivement y avoir un double enjeux :
 - trop peu d'information sur la structure du site risquaient de donner trop de liberté 
 - trop d'information risquaient de surcharger le contexte et donc l'efficacité de l'IA.
