@@ -187,18 +187,18 @@ Le projet a été construit par un orchestrateur qui délègue à trois sous-age
 
 1. orchestrateur → skills : écriture de `scripts/data_utils.py` et
    `scripts/distances.py` à partir des skills `data-utils` et `distances`,
-   puis vérification par `uv run python` (exemples des SKILL.md) ;
+   puis vérification par `uv run python` (exemples des SKILL.md) 
 2. spawn de l'agent `donnees` (`config_name="donnees"`) : « écris
    `scripts/donnees.py` (`preparer_dataset`) et `scripts/verif_donnees.py`
    selon AGENTS.md, exécute `uv run python scripts/verif_donnees.py` et
-   rapporte la sortie » ;
+   rapporte la sortie » 
 3. spawn de l'agent `matching` (`config_name="matching"`) : « écris
    `scripts/matching.py` (`score_global`) et `scripts/verif_matching.py`,
-   exécute `uv run python scripts/verif_matching.py` et rapporte la sortie » ;
+   exécute `uv run python scripts/verif_matching.py` et rapporte la sortie »
 4. spawn de l'agent `visualisation` (`config_name="visualisation"`) : « écris
    `scripts/visualisation.py`, `scripts/orchestrateur.py` et `comparateur.py`,
    puis `scripts/verif_visualisation.py`, exécute
-   `uv run python scripts/verif_visualisation.py` et rapporte la sortie » ;
+   `uv run python scripts/verif_visualisation.py` et rapporte la sortie »
 5. l'orchestrateur relance lui-même les trois vérifications avant de mettre à
    jour ce README.
 
